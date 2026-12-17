@@ -9,7 +9,7 @@ Bu klasör, Yüksek Lisans Yazılım Kalitesi ve Test Teknikleri dersi kapsamın
 | Üye | Modül | Test Aralığı | Backend Test Klasörleri | Playwright UI & Sistem Dosyaları | Rapor Dosyası | Durum |
 |---|---|---|---|---|---|---|
 | **Kişi 1** | Faturalar & Tekrarlayan Faturalar | `TC-INV-001` – `042` | `tests/Unit/Person1/`, `tests/Feature/Person1/` | `tests/E2E/tests/person1.ui.spec.ts`, `person1.system.spec.ts` | `docs/PERSON1_TEST_RAPORU.md` | Bekliyor |
-| **Kişi 2** | Müşteriler & Teklifler | `TC-CUS-001` – `042` | `tests/Unit/Person2/`, `tests/Feature/Person2/` | `tests/E2E/tests/person2.ui.spec.ts`, `person2.system.spec.ts` | `docs/PERSON2_TEST_RAPORU.md` | Bekliyor |
+| **Kişi 2** | Müşteriler & Teklifler | `TC-CUS-001` – `042` | `tests/Unit/Person2/`, `tests/Feature/Person2/` | `tests/E2E/tests/person2.ui.spec.ts`, `person2.system.spec.ts` | [PERSON2_TEST_RAPORU.md](./PERSON2_TEST_RAPORU.md) | **Tamamlandı (23 PASS / 19 FAIL)** |
 | **Kişi 3** | Ödemeler, Giderler, Ayarlar & RBAC | `TC-PAY-001` – `042` | `tests/Unit/Person3/`, `tests/Feature/Person3/` | `tests/E2E/tests/person3.ui.spec.ts`, `person3.system.spec.ts` | [PERSON3_TEST_RAPORU.md](./PERSON3_TEST_RAPORU.md) | **Tamamlandı (27 PASS / 15 FAIL)** |
 
 ## Dokümanlar
